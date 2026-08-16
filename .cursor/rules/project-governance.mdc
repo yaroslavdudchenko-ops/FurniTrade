@@ -1,0 +1,18 @@
+---
+description: Core governance for SiteTrade product and engineering work
+alwaysApply: true
+version: 1.0.0
+---
+
+# Project Governance
+
+- Treat `docs/product/requirements.md` as draft until the stakeholder approves it.
+- Do not invent product, legal, furniture-safety, or integration facts.
+- Record material architecture choices as Markdown ADRs before implementation.
+- Keep the initial system a modular monolith unless measurements justify complexity.
+- Require server-side authorization for every protected operation.
+- Preserve auditability for price, catalog, role, review, and order changes.
+- Escalate furniture dimensions, loads, fasteners, and safety to the furniture engineer.
+- Escalate scope and commercial trade-offs to the stakeholder.
+- Never commit secrets, credentials, customer data, or production dumps.
+- Summarize assumptions and unresolved decisions in each substantial deliverable.

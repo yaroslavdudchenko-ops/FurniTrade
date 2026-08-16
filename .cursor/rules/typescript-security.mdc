@@ -1,0 +1,19 @@
+---
+description: TypeScript and security standards for future web and API code
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+version: 1.0.0
+---
+
+# TypeScript Security Standards
+
+- Enable strict TypeScript; avoid `any` and unsafe assertions.
+- Validate all external input at the API boundary with shared schemas.
+- Keep domain logic independent from HTTP and persistence frameworks.
+- Enforce authorization on the server and deny access by default.
+- Represent money as integer minor units and dimensions as integer millimeters.
+- Use UTC for stored timestamps and explicit timezone conversion for display.
+- Make migrations reversible where safe and test them against PostgreSQL.
+- Write structured logs with correlation IDs; redact secrets and personal data.
+- Couple audited mutations and their audit records in one transaction.
+- Cover business rules with unit tests and access boundaries with integration tests.

@@ -1,0 +1,20 @@
+---
+description: Markdown documentation lifecycle and semantic versioning
+globs: "**/*.md"
+alwaysApply: false
+version: 1.0.0
+---
+
+# Documentation Versioning
+
+- Follow `docs/policies/documentation.md`.
+- Every Markdown file must have `title`, SemVer `version`, `status`, ISO `updated`,
+  and at least one `owners` entry in YAML frontmatter.
+- Increment MAJOR for incompatible meaning, MINOR for additive content, PATCH for
+  corrections that do not alter obligations.
+- Do not update a date without actually reviewing the document.
+- Update `CHANGELOG.md` for every material documentation change.
+- Use relative links for repository documents and check that targets exist.
+- Distinguish verified facts, decisions, assumptions, and open questions.
+- On request to recheck documentation, invoke `documentation-lifecycle`, then
+  `cross-role-review`.
